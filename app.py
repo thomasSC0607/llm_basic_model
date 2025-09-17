@@ -19,7 +19,7 @@ if api_key:
         if st.button("Enviar") and user_input.strip():
             with st.spinner("Pensando..."):
                 response = client.chat.completions.create(
-                    model="llama3-8b-8192",
+                    model="llama-3.1-8b-instant",
                     messages=[
                         {"role": "system", "content": "Eres un asistente útil y conciso."},
                         {"role": "user", "content": user_input}
